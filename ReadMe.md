@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou o Gabriel
 
-### Desenvolvedor Full Stack .NET | C# | ASP.NET Core | SQL Server | Angular
+### Desenvolvedor Full Stack .NET | C# | ASP.NET Core | SQL Server
 
 Sou desenvolvedor de software em início de carreira, com experiência no desenvolvimento e manutenção de aplicações utilizando **C#, .NET, ASP.NET, SQL Server e APIs REST**.
 
