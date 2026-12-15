@@ -8,7 +8,7 @@ Atualmente, venho aprofundando meus conhecimentos em desenvolvimento **back-end 
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## 🛠️ Tecnologias e ferramentas que estou estudando
 
 ### Back-end
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
@@ -20,7 +20,6 @@ Atualmente, venho aprofundando meus conhecimentos em desenvolvimento **back-end 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
 ### Banco de dados
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
