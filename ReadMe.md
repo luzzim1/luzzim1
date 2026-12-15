@@ -88,6 +88,7 @@ Projeto universitário desenvolvido com foco em **reciclagem consciente e descar
 - Testes automatizados
 - Clean Code
 - Arquitetura de software
+- IA aplicada ao desenvolvimento de software
 
 ---
 
